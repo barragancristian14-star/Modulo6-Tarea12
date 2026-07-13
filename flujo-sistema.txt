@@ -1,0 +1,18 @@
+1. Un ciudadano crea una nueva causa ingresando el 
+titulo y la descripcion.
+
+2. El sistema registra la informacion de la causa en
+la base de datos.
+
+3. La causa aparece en la lista para que otros 
+ciudadanos puedan verla.
+
+4. Los ciudadanos interesados hacen clic en el boton
+de apoyo para respaldar la causa.
+
+5. El sistema cuenta y actualiza automaticamente el
+numero de apoyos recibidos.
+
+6. Cuando la causa alcanza los apoyos necesarios,
+el sistema genera un documento PDF con la peticion 
+para su presentacion.

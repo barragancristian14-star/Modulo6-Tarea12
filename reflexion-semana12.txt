@@ -1,0 +1,10 @@
+Durante este curso aprendí que la tecnología es una herramienta muy útil para fortalecer la participación ciudadana.
+También comprendí que las plataformas digitales pueden facilitar la organización de las comunidades.
+Aprendí la importancia de utilizar Git y GitHub para gestionar proyectos de forma ordenada.
+Conocí el uso de bases de datos para almacenar información de manera segura.
+Entendí cómo la automatización con n8n y Telegram ayuda a agilizar procesos y notificaciones.
+Además, aprendí que proteger los datos personales de los usuarios es una responsabilidad fundamental.
+La transparencia y la seguridad generan mayor confianza en las plataformas digitales.
+Este curso me permitió conocer herramientas que pueden aportar soluciones a problemas reales de la comunidad.
+En general, considero que la tecnología bien utilizada puede generar un impacto positivo y fomentar una mayor participación ciudadana.
+
